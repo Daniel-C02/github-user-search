@@ -1,0 +1,65 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+/* Import Tailwind */
+@import "tailwindcss";
+
+/* 'dark' variant selector */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Light mode theme colors */
+:root {
+    /* Light Mode Colors */
+    --color-primary: #0079ff;
+    --color-bg: #f6f8ff;
+    --color-card: #fefefe;
+    --color-text: #4b6a9b;
+    --color-text-alt: #2b3442;
+    --color-icon: #697c9a;
+}
+
+/* Dark mode theme colors */
+.dark {
+    /* Dark Mode Colors */
+    --color-primary: #0079ff;
+    --color-bg: #141d2f;
+    --color-card: #1e2a47;
+    --color-text: #ffffff;
+    --color-text-alt: #ffffff;
+    --color-icon: #fefefe;
+}
+
+/*
+ * Tailwind theme variables
+ */
+@theme {
+    /* Light Mode Colors */
+    --color-primary: var(--color-primary);
+    --color-bg: var(--color-bg);
+    --color-card: var(--color-card);
+    --color-text: var(--color-text);
+    --color-text-alt: var(--color-text-alt);
+    --color-icon: var(--color-icon);
+
+    --font-mono: "Space Mono", monospace;
+
+    --text-h1: 26px;
+    --font-weight-h1: 700;
+    --leading-h1: 34px;
+
+    --text-h2: 22px;
+    --font-weight-h2: 700;
+    --leading-h2: 30px;
+
+    --text-h3: 16px;
+    --font-weight-h3: 400;
+    --leading-h3: 24px;
+
+    --text-h4: 13px;
+    --font-weight-h4: 400;
+    --leading-h4: 20px;
+
+    --text-body: 14px;
+    --font-weight-body: 400;
+    --leading-body: 22px;
+}
